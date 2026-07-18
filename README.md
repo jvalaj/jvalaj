@@ -9,12 +9,12 @@ background: i used to do a lot of art and liked the idea of creating stuff, now 
 <table>
    <tr>
     <td align="center">
-      <a href="https://stickglass.vercel.app">stick</a><br/>
-      <img width="350" src="https://github.com/user-attachments/assets/f573e7fa-4fa2-4a6e-b5a0-03d622f2e43a" />
-    </td>
-    <td align="center">
       <a href="https://www.traceui.app/">traceUI</a><br/>
         <img  src="https://github.com/user-attachments/assets/3ead0a64-43b4-4017-9f06-e284bcba87de" width="350" />
+    </td>
+      <td align="center">
+      <a href="https://marketplace.visualstudio.com/items?itemName=JvalajPandey.vschatt">VS Chat</a><br/>
+      <img src="https://github.com/user-attachments/assets/d40df252-3c84-4523-9eb7-dbb8b2aed8af" width="350"/>
     </td>
   </tr>
   <tr>
@@ -30,12 +30,12 @@ background: i used to do a lot of art and liked the idea of creating stuff, now 
 
   <tr>
     <td align="center">
-      <a href="https://marketplace.visualstudio.com/items?itemName=JvalajPandey.vschatt">VS Chat</a><br/>
-      <img src="https://github.com/user-attachments/assets/d40df252-3c84-4523-9eb7-dbb8b2aed8af" width="350"/>
-    </td>
-    <td align="center">
       <a href="https://komalkids.com">Komal</a><br/>
       <img src="https://github.com/user-attachments/assets/8252955e-4176-4f2e-8fda-ba63ccceed25" width="350"/>
+    </td>
+      <td align="center">
+      <a href="https://stickglass.vercel.app">stick</a><br/>
+      <img width="350" src="https://github.com/user-attachments/assets/f573e7fa-4fa2-4a6e-b5a0-03d622f2e43a" />
     </td>
   </tr>
 

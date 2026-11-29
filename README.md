@@ -3,8 +3,8 @@
 <img src="assets/cards/kpis.svg" width="800" /><br/>
 <img src="assets/cards/chart.svg" width="500" /><img src="assets/cards/langs.svg" width="300" /><br/>
 <img src="assets/cards/store-header.svg" width="800" /><br/>
-<a href="https://github.com/jvalaj"><img src="assets/cards/app-wisprlow.svg" width="266" /></a><a href="https://no-more-scroll.vercel.app"><img src="assets/cards/app-nomorescroll.svg" width="266" /></a><a href="https://traceui.app"><img src="assets/cards/app-traceui.svg" width="266" /></a><br/>
-<a href="https://github.com/jvalaj/stick"><img src="assets/cards/app-stick.svg" width="266" /></a><a href="https://trygrid.app"><img src="assets/cards/app-grid.svg" width="266" /></a><a href="https://github.com/jvalaj/sennheiser-mac"><img src="assets/cards/app-accentum.svg" width="266" /></a><br/>
+<a href="https://wisprlow.vercel.app"><img src="assets/cards/app-wisprlow.svg" width="266" /></a><a href="https://no-more-scroll.vercel.app"><img src="assets/cards/app-nomorescroll.svg" width="266" /></a><a href="https://traceui.app"><img src="assets/cards/app-traceui.svg" width="266" /></a><br/>
+<a href="https://stickglass.vercel.app"><img src="assets/cards/app-stick.svg" width="266" /></a><a href="https://trygrid.app"><img src="assets/cards/app-grid.svg" width="266" /></a><a href="https://github.com/jvalaj/sennheiser-mac"><img src="assets/cards/app-accentum.svg" width="266" /></a><br/>
 <a href="https://getnav.app"><img src="assets/cards/app-nav.svg" width="266" /></a><a href="https://marketplace.visualstudio.com/items?itemName=JvalajPandey.vschatt"><img src="assets/cards/app-vschat.svg" width="266" /></a><a href="https://github.com/jvalaj/dontstopclaude"><img src="assets/cards/app-dontstopclaude.svg" width="266" /></a>
 </p>
 

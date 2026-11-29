@@ -192,10 +192,10 @@ def stats(s):
 
 APPS = [
     # icon file, icon kwargs, name, subtitle, button, link
-    ("wisprlow", {}, "Wispr Low", "Open-source alternative to Wispr Flow", "GET", "https://github.com/jvalaj"),
+    ("wisprlow", {}, "Wispr Low", "Open-source alternative to Wispr Flow", "GET", "https://wisprlow.vercel.app"),
     ("nomorescroll", {}, "No More Scroll", "Quit doomscrolling", "GET", "https://no-more-scroll.vercel.app"),
     ("traceui", {"tile": "#ffffff", "pad": 0.14}, "TraceUI", "Turn your website into ads", "GET", "https://traceui.app"),
-    ("stick", {}, "Stick", "Liquid glass sticky notes for Mac", "GET", "https://github.com/jvalaj/stick"),
+    ("stick", {}, "Stick", "Liquid glass sticky notes for Mac", "GET", "https://stickglass.vercel.app"),
     ("grid", {}, "Grid", "Make flowcharts with AI", "GET", "https://trygrid.app"),
     ("accentum", {}, "Accentum", "ANC toggle for Sennheiser headphones", "GET", "https://github.com/jvalaj/sennheiser-mac"),
     ("nav", {}, "Nav", "OpenClaw alternative (DIY)", "GET", "https://getnav.app"),

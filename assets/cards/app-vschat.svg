@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="118" viewBox="0 0 280 118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-<rect width="280" height="118" fill="#fff"/>
-<defs><linearGradient id="vs-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa3ff"/><stop offset="1" stop-color="#1259d6"/></linearGradient><linearGradient id="vs-bub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4ecfa"/></linearGradient></defs><g transform="translate(16,22) scale(1.143)"><rect width="56" height="56" rx="12.6" fill="url(#vs-bg)"/><rect x=".5" y=".5" width="55" height="55" rx="12.3" fill="none" stroke="#fff" stroke-opacity="0.18"/><path d="M14 15 h28 a6 6 0 0 1 6 6 v14 a6 6 0 0 1 -6 6 h-15 l-7 6.5 v-6.5 h-6 a6 6 0 0 1 -6 -6 v-14 a6 6 0 0 1 6 -6 z" fill="url(#vs-bub)"/><path d="M22.5 23.5 l-4.5 4.5 l4.5 4.5 M33.5 23.5 l4.5 4.5 l-4.5 4.5 M30 21.5 l-4 13" fill="none" stroke="#1a66e0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="94" y="36" font-size="15" font-weight="600" fill="#111111">VS Chat</text>
-<text x="94" y="54" font-size="12.5" fill="#8a8a8a">Chat inside VS Code</text>
-<rect x="94" y="78" width="62" height="24" rx="12" fill="#eef0f3"/><text x="125.0" y="94.5" font-size="12.5" font-weight="700" fill="#0a7cff" text-anchor="middle">GET</text>
-<line x1="94" y1="117.5" x2="272" y2="117.5" stroke="#e6e6e6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="126" viewBox="0 0 280 126" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.07"/></filter>
+<clipPath id="cc"><rect x="7" y="7" width="266" height="112" rx="28"/></clipPath>
+
+</defs>
+<rect x="7" y="7" width="266" height="112" rx="28" fill="#ffffff" filter="url(#sh)"/>
+<g clip-path="url(#cc)"><defs><linearGradient id="vs-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa3ff"/><stop offset="1" stop-color="#1259d6"/></linearGradient><linearGradient id="vs-bub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4ecfa"/></linearGradient></defs><g transform="translate(21,25) scale(1.0)"><rect width="56" height="56" rx="12.6" fill="url(#vs-bg)"/><rect x=".5" y=".5" width="55" height="55" rx="12.3" fill="none" stroke="#fff" stroke-opacity="0.18"/><path d="M14 15 h28 a6 6 0 0 1 6 6 v14 a6 6 0 0 1 -6 6 h-15 l-7 6.5 v-6.5 h-6 a6 6 0 0 1 -6 -6 v-14 a6 6 0 0 1 6 -6 z" fill="url(#vs-bub)"/><path d="M22.5 23.5 l-4.5 4.5 l4.5 4.5 M33.5 23.5 l4.5 4.5 l-4.5 4.5 M30 21.5 l-4 13" fill="none" stroke="#1a66e0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="93" y="39" font-size="15" font-weight="600" fill="#111111">VS Chat</text>
+<text x="93" y="57" font-size="12.5" fill="#8a8a8a">Chat inside VS Code</text>
+<rect x="93" y="87" width="62" height="24" rx="12" fill="#eef0f3"/><text x="124.0" y="103.5" font-size="12.5" font-weight="700" fill="#0a7cff" text-anchor="middle">GET</text></g>
+<rect x="7.5" y="7.5" width="265" height="111" rx="28" fill="none" stroke="#ececec"/>
 </svg>

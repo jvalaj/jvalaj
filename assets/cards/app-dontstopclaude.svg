@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="118" viewBox="0 0 280 118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-<rect width="280" height="118" fill="#fff"/>
-<defs></defs><g transform="translate(16,22) scale(1.143)"><rect width="56" height="56" rx="12.6" fill="#d97757"/><rect x=".5" y=".5" width="55" height="55" rx="12.3" fill="none" stroke="#fff" stroke-opacity="0.18"/><path d="M28 13 v30 M13 28 h30 M17.5 17.5 l21 21 M38.5 17.5 l-21 21" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/></g>
-<text x="94" y="36" font-size="15" font-weight="600" fill="#111111">Don't Stop Claude</text>
-<text x="94" y="54" font-size="12.5" fill="#8a8a8a">Claude keeps going with lid</text><text x="94" y="69" font-size="12.5" fill="#8a8a8a">closed</text>
-<rect x="94" y="78" width="62" height="24" rx="12" fill="#eef0f3"/><text x="125.0" y="94.5" font-size="12.5" font-weight="700" fill="#0a7cff" text-anchor="middle">GET</text>
-<line x1="94" y1="117.5" x2="272" y2="117.5" stroke="#e6e6e6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="126" viewBox="0 0 280 126" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.07"/></filter>
+<clipPath id="cc"><rect x="7" y="7" width="266" height="112" rx="28"/></clipPath>
+
+</defs>
+<rect x="7" y="7" width="266" height="112" rx="28" fill="#ffffff" filter="url(#sh)"/>
+<g clip-path="url(#cc)"><defs></defs><g transform="translate(21,25) scale(1.0)"><rect width="56" height="56" rx="12.6" fill="#d97757"/><rect x=".5" y=".5" width="55" height="55" rx="12.3" fill="none" stroke="#fff" stroke-opacity="0.18"/><path d="M28 13 v30 M13 28 h30 M17.5 17.5 l21 21 M38.5 17.5 l-21 21" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/></g>
+<text x="93" y="39" font-size="15" font-weight="600" fill="#111111">Don't Stop Claude</text>
+<text x="93" y="57" font-size="12.5" fill="#8a8a8a">Claude keeps going with</text><text x="93" y="72" font-size="12.5" fill="#8a8a8a">lid closed</text>
+<rect x="93" y="87" width="62" height="24" rx="12" fill="#eef0f3"/><text x="124.0" y="103.5" font-size="12.5" font-weight="700" fill="#0a7cff" text-anchor="middle">GET</text></g>
+<rect x="7.5" y="7.5" width="265" height="111" rx="28" fill="none" stroke="#ececec"/>
 </svg>

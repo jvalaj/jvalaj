@@ -229,7 +229,7 @@ def button(x, y, label, w=62):
             f'<text x="{x + w / 2}" y="{y + 16.5}" font-size="12.5" font-weight="700" fill="#0a7cff" text-anchor="middle">{label}</text>')
 
 
-def sub_lines(sub, width=27):
+def sub_lines(sub, x, y, width=25):
     lines, cur = [], ""
     for word in sub.split():
         if cur and len(cur) + 1 + len(word) > width:
@@ -237,30 +237,26 @@ def sub_lines(sub, width=27):
         else:
             cur = f"{cur} {word}".strip()
     lines.append(cur)
-    return "".join(f'<text x="94" y="{54 + i * 15}" font-size="12.5" fill="{MUTE}">{esc(l)}</text>' for i, l in enumerate(lines[:2]))
+    return "".join(f'<text x="{x}" y="{y + i * 15}" font-size="12.5" fill="{MUTE}">{esc(l)}</text>' for i, l in enumerate(lines[:2]))
 
 
 def store():
-    """Mac App Store grid: a white section with a big title, then 3-across app rows."""
-    write("store-header.svg", f"""<svg xmlns="http://www.w3.org/2000/svg" width="280" height="56" viewBox="0 0 280 56" font-family="{SF}">
-<text x="16" y="40" font-size="28" font-weight="700" letter-spacing="-0.6" fill="{INK}">Apps</text>
-</svg>""")
-    w, h = 280, 118
+    """App Store look: an 'Apps' title card, then one rounded card per app."""
+    write("store-header.svg", card(840, 74, f'<text x="{M + 22}" y="{M + 41}" font-size="26" font-weight="700" letter-spacing="-0.6" fill="{INK}">Apps</text>'))
+    w, h = 280, 126
     for key, kw, name, sub, btn, _ in APPS:
+        ix, iy, tx = M + 14, M + 18, M + 86
         if key in GLYPHS:
             tile, gdefs, glyph = GLYPHS[key]
-            ic = (f'<defs>{gdefs}</defs><g transform="translate(16,22) scale(1.143)"><rect width="56" height="56" rx="12.6" fill="{tile}"/>'
+            ic = (f'<defs>{gdefs}</defs><g transform="translate({ix},{iy}) scale(1.0)"><rect width="56" height="56" rx="12.6" fill="{tile}"/>'
                   f'<rect x=".5" y=".5" width="55" height="55" rx="12.3" fill="none" stroke="#fff" stroke-opacity="0.18"/>{glyph}</g>')
         else:
-            ic = app_icon(16, 22, 64, icon_b64(key, **kw), key)
-        write(f"app-{key}.svg", f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="{SF}">
-<rect width="{w}" height="{h}" fill="#fff"/>
-{ic}
-<text x="94" y="36" font-size="15" font-weight="600" fill="{INK}">{esc(name)}</text>
-{sub_lines(sub)}
-{button(94, 78, btn)}
-<line x1="94" y1="{h - .5}" x2="{w - 8}" y2="{h - .5}" stroke="{GRID}"/>
-</svg>""")
+            ic = app_icon(ix, iy, 56, icon_b64(key, **kw), key)
+        body = f"""{ic}
+<text x="{tx}" y="{M + 32}" font-size="15" font-weight="600" fill="{INK}">{esc(name)}</text>
+{sub_lines(sub, tx, M + 50)}
+{button(tx, M + 80, btn)}"""
+        write(f"app-{key}.svg", card(w, h, body))
 
 
 def heading(name, title, sub):

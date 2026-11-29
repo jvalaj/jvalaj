@@ -1,3 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="56" viewBox="0 0 280 56" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-<text x="16" y="40" font-size="28" font-weight="700" letter-spacing="-0.6" fill="#111111">Apps</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="74" viewBox="0 0 840 74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.07"/></filter>
+<clipPath id="cc"><rect x="7" y="7" width="826" height="60" rx="28"/></clipPath>
+
+</defs>
+<rect x="7" y="7" width="826" height="60" rx="28" fill="#ffffff" filter="url(#sh)"/>
+<g clip-path="url(#cc)"><text x="29" y="48" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#111111">Apps</text></g>
+<rect x="7.5" y="7.5" width="825" height="59" rx="28" fill="none" stroke="#ececec"/>
 </svg>

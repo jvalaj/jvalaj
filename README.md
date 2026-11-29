@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="assets/cards/kpis-1.svg" width="400" /><img src="assets/cards/kpis-2.svg" width="400" /><br/>
+<img src="assets/cards/kpis.svg" width="800" /><br/>
 <img src="assets/cards/chart.svg" width="500" /><img src="assets/cards/langs.svg" width="300" />
 </p>
 

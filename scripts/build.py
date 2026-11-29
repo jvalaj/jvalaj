@@ -142,15 +142,19 @@ def experience():
 
 def stats(s):
     """No More Scroll dashboard look, split into tiles so each one stays readable on a phone."""
-    kpis = [("kpi-contribs", "Contributions this year", f"{s['contribs']:,}"), ("kpi-repos", "Public repos", str(s["repos"])),
+    kpis = [("kpi-contribs", "Contributions", f"{s['contribs']:,}"), ("kpi-repos", "Repos", str(s["repos"])),
             ("kpi-stars", "Stars", str(s["stars"])), ("kpi-followers", "Followers", str(s["followers"]))]
-    def kpi(x, k, v):
-        return (f'<text x="{x + 20}" y="{M + 34}" font-size="12" fill="{MUTE}">{esc(k)}</text>'
-                f'<text x="{x + 20}" y="{M + 84}" font-size="40" font-weight="300" letter-spacing="-1" fill="{INK}">{v}</text>')
-    # two numbers per tile: 2 tiles side by side on desktop, stacked on a phone
-    for n, pair in enumerate([kpis[:2], kpis[2:]], 1):
-        body = kpi(M, *pair[0][1:]) + f'<line x1="200" y1="{M + 18}" x2="200" y2="{130 - M - 18}" stroke="{GRID}"/>' + kpi(200 - 4, *pair[1][1:])
-        write(f"kpis-{n}.svg", card(400, 130, body))
+    # one strip, 4 numbers in a row; it shrinks as a whole on phones instead of stacking
+    w, h = 640, 112
+    cw = (w - 2 * M) / 4
+    body = ""
+    for i, (_, k, v) in enumerate(kpis):
+        x = M + i * cw
+        if i:
+            body += f'<line x1="{x:.1f}" y1="{M + 18}" x2="{x:.1f}" y2="{h - M - 18}" stroke="{GRID}"/>'
+        body += (f'<text x="{x + 18:.1f}" y="{M + 30}" font-size="13" fill="{MUTE}">{esc(k)}</text>'
+                 f'<text x="{x + 18:.1f}" y="{M + 70}" font-size="34" font-weight="300" letter-spacing="-0.8" fill="{INK}">{v}</text>')
+    write("kpis.svg", card(w, h, body))
     # commits per week: smooth line with a gradient area under it
     w, h = 500, 210
     L, inner = M + 20, w - 2 * M - 40

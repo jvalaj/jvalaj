@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="112" viewBox="0 0 640 112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity="0.07"/></filter>
+<clipPath id="cc"><rect x="14" y="14" width="612" height="84" rx="28"/></clipPath>
+
+</defs>
+<rect x="14" y="14" width="612" height="84" rx="28" fill="#ffffff" filter="url(#sh)"/>
+<g clip-path="url(#cc)"><text x="32.0" y="44" font-size="13" fill="#8a8a8a">Contributions</text><text x="32.0" y="84" font-size="34" font-weight="300" letter-spacing="-0.8" fill="#111111">608</text><line x1="167.0" y1="32" x2="167.0" y2="80" stroke="#e6e6e6"/><text x="185.0" y="44" font-size="13" fill="#8a8a8a">Repos</text><text x="185.0" y="84" font-size="34" font-weight="300" letter-spacing="-0.8" fill="#111111">48</text><line x1="320.0" y1="32" x2="320.0" y2="80" stroke="#e6e6e6"/><text x="338.0" y="44" font-size="13" fill="#8a8a8a">Stars</text><text x="338.0" y="84" font-size="34" font-weight="300" letter-spacing="-0.8" fill="#111111">11</text><line x1="473.0" y1="32" x2="473.0" y2="80" stroke="#e6e6e6"/><text x="491.0" y="44" font-size="13" fill="#8a8a8a">Followers</text><text x="491.0" y="84" font-size="34" font-weight="300" letter-spacing="-0.8" fill="#111111">10</text></g>
+<rect x="14.5" y="14.5" width="611" height="83" rx="28" fill="none" stroke="#ececec"/>
+</svg>

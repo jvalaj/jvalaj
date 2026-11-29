@@ -193,7 +193,7 @@ def stats(s):
 APPS = [
     # icon file, icon kwargs, name, subtitle, button, link
     ("wisprlow", {}, "Wispr Low", "Open-source alternative to Wispr Flow", "GET", "https://wisprlow.vercel.app"),
-    ("nomorescroll", {}, "No More Scroll", "Quit doomscrolling", "GET", "https://no-more-scroll.vercel.app"),
+    ("nomorescroll", {}, "No More Scroll", "Quit doomscrolling", "GET", "https://apps.apple.com/us/app/no-more-scroll/id6834557532"),
     ("traceui", {"tile": "#ffffff", "pad": 0.14}, "TraceUI", "Turn your website into ads", "GET", "https://traceui.app"),
     ("stick", {}, "Stick", "Liquid glass sticky notes for Mac", "GET", "https://stickglass.vercel.app"),
     ("grid", {}, "Grid", "Make flowcharts with AI", "GET", "https://trygrid.app"),

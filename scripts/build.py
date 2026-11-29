@@ -21,7 +21,7 @@ INK, MUTE, SOFT, GRID, FAINT, PAPER = "#111111", "#8a8a8a", "#c8c8c8", "#e6e6e6"
 UP = "#2e9e62"
 SF = "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
 MONO = "'SF Mono', ui-monospace, Menlo, Consolas, monospace"
-M = 14  # transparent margin around every card, so the shadow has room
+M = 7  # transparent margin around every card, so the shadow has room
 R = 28  # card corner radius
 
 
@@ -34,7 +34,7 @@ def card(w, h, body, defs="", bg=PAPER):
     cw, ch = w - 2 * M, h - 2 * M
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="{SF}">
 <defs>
-<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity="0.07"/></filter>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.07"/></filter>
 <clipPath id="cc"><rect x="{M}" y="{M}" width="{cw}" height="{ch}" rx="{R}"/></clipPath>
 {defs}
 </defs>

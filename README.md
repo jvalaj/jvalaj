@@ -1,8 +1,5 @@
 <p align="center">
-<a href="https://jvalaj.com"><img src="assets/cards/hero.svg" width="800" /></a>
-</p>
-
-<p align="center">
+<a href="https://jvalaj.com"><img src="assets/cards/hero.svg" width="800" /></a><br/>
 <img src="assets/cards/kpis.svg" width="800" /><br/>
 <img src="assets/cards/chart.svg" width="500" /><img src="assets/cards/langs.svg" width="300" />
 </p>

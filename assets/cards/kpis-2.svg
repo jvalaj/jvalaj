@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="130" viewBox="0 0 400 130" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity="0.07"/></filter>
+<clipPath id="cc"><rect x="14" y="14" width="372" height="102" rx="28"/></clipPath>
+
+</defs>
+<rect x="14" y="14" width="372" height="102" rx="28" fill="#ffffff" filter="url(#sh)"/>
+<g clip-path="url(#cc)"><text x="34" y="48" font-size="12" fill="#8a8a8a">Stars</text><text x="34" y="98" font-size="40" font-weight="300" letter-spacing="-1" fill="#111111">11</text><line x1="200" y1="32" x2="200" y2="98" stroke="#e6e6e6"/><text x="216" y="48" font-size="12" fill="#8a8a8a">Followers</text><text x="216" y="98" font-size="40" font-weight="300" letter-spacing="-1" fill="#111111">10</text></g>
+<rect x="14.5" y="14.5" width="371" height="101" rx="28" fill="none" stroke="#ececec"/>
+</svg>

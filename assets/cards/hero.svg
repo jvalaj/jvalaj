@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity="0.07"/></filter>
+<clipPath id="cc"><rect x="14" y="14" width="832" height="302" rx="28"/></clipPath>
+<linearGradient id="blob" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0" stop-color="#f9d64a"/><stop offset="0.45" stop-color="#f6b53b"/><stop offset="0.75" stop-color="#f17a3d"/><stop offset="1" stop-color="#ec4f4a"/></linearGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect x="14" y="14" width="832" height="302" rx="28" fill="#ffffff" filter="url(#sh)"/>
+<g clip-path="url(#cc)"><path transform="translate(300,0)" filter="url(#soft)" fill="url(#blob)" d="M470 40 C 540 40, 560 120, 540 200 C 525 260, 470 300, 410 300 C 350 300, 315 250, 335 205 C 352 168, 400 170, 418 140 C 436 110, 400 40, 470 40 Z"/>
+<text x="44" y="104" font-size="40" font-weight="600" letter-spacing="-1.2" fill="#111111">Jvalaj <tspan fill="#9a9a9a" font-weight="400">is a</tspan></text>
+<text x="44" y="152" font-size="40" font-weight="600" letter-spacing="-1.2" fill="#111111">designer <tspan fill="#9a9a9a" font-weight="400">&amp;</tspan></text>
+<text x="44" y="200" font-size="40" font-weight="600" letter-spacing="-1.2" fill="#111111">engineer</text>
+<rect x="44" y="208" width="162" height="3" rx="1.5" fill="#111111" opacity="0.85"/>
+<text x="44" y="262" font-size="16" fill="#555">i design, code and own products</text>
+<text x="44" y="290" font-size="16" fill="#8a8a8a">stay hungry, stay curious.</text></g>
+<rect x="14.5" y="14.5" width="831" height="301" rx="28" fill="none" stroke="#ececec"/>
+</svg>

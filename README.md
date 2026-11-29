@@ -1,10 +1,28 @@
-### Hi, I'm Jvalaj Pandey
+<p align="center">
+<a href="https://jvalaj.com"><img src="assets/cards/hero.svg" width="800" /></a>
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=jvala&label=Profile%20views&color=0e75b6&style=flat)
+<p align="center">
+<img src="assets/cards/kpis-1.svg" width="400" /><img src="assets/cards/kpis-2.svg" width="400" /><br/>
+<img src="assets/cards/chart.svg" width="500" /><img src="assets/cards/langs.svg" width="300" />
+</p>
 
-background: i used to do a lot of art and liked the idea of creating stuff, now i like to build stuff with code :)
+<p align="center">
+<img src="assets/cards/store-header.svg" width="280" align="left" /><br clear="left" />
+<a href="https://github.com/jvalaj"><img src="assets/cards/app-wisprlow.svg" width="266" /></a><a href="https://no-more-scroll.vercel.app"><img src="assets/cards/app-nomorescroll.svg" width="266" /></a><a href="https://traceui.app"><img src="assets/cards/app-traceui.svg" width="266" /></a><br/>
+<a href="https://github.com/jvalaj/stick"><img src="assets/cards/app-stick.svg" width="266" /></a><a href="https://trygrid.app"><img src="assets/cards/app-grid.svg" width="266" /></a><a href="https://github.com/jvalaj/sennheiser-mac"><img src="assets/cards/app-accentum.svg" width="266" /></a><br/>
+<a href="https://getnav.app"><img src="assets/cards/app-nav.svg" width="266" /></a><a href="https://marketplace.visualstudio.com/items?itemName=JvalajPandey.vschatt"><img src="assets/cards/app-vschat.svg" width="266" /></a><a href="https://github.com/jvalaj/dontstopclaude"><img src="assets/cards/app-dontstopclaude.svg" width="266" /></a>
+</p>
 
-## work
+<p align="center">
+<a href="https://x.com/jvalaj13">x</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/jvalaj">linkedin</a> &nbsp;·&nbsp;
+<a href="https://www.jvalaj.com/">portfolio</a> &nbsp;·&nbsp;
+<a href="https://www.behance.net/jvalajpandey">behance</a>
+</p>
+
+<details>
+<summary>everything else i've built</summary>
 
 <table>
    <tr>
@@ -74,8 +92,4 @@ background: i used to do a lot of art and liked the idea of creating stuff, now 
   </tr>
 </table>
 
-## socials
-[x](https://x.com/jvalaj13) &nbsp;&nbsp;&nbsp;&nbsp; 
-[linkedIn](https://www.linkedin.com/in/jvalaj) &nbsp;&nbsp;&nbsp;&nbsp; 
-[portfolio](https://www.jvalaj.com/) &nbsp;&nbsp;&nbsp;&nbsp; 
-[behance](https://www.behance.net/jvalajpandey)
+</details>

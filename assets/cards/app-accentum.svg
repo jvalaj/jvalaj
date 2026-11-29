@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="118" viewBox="0 0 280 118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="280" height="118" fill="#fff"/>
+<defs><linearGradient id="ac-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3e"/><stop offset="1" stop-color="#0c0c0e"/></linearGradient><linearGradient id="ac-cup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f6"/><stop offset="1" stop-color="#b9bcc4"/></linearGradient></defs><g transform="translate(16,22) scale(1.143)"><rect width="56" height="56" rx="12.6" fill="url(#ac-bg)"/><rect x=".5" y=".5" width="55" height="55" rx="12.3" fill="none" stroke="#fff" stroke-opacity="0.18"/><path d="M14 32 v-4 a14 14 0 0 1 28 0 v4" fill="none" stroke="#d9dbe0" stroke-width="3.4" stroke-linecap="round"/><rect x="10" y="28.5" width="10.5" height="16" rx="5" fill="url(#ac-cup)"/><rect x="35.5" y="28.5" width="10.5" height="16" rx="5" fill="url(#ac-cup)"/><rect x="18.5" y="31" width="3" height="11" rx="1.5" fill="#6b6e76"/><rect x="34.5" y="31" width="3" height="11" rx="1.5" fill="#6b6e76"/><path d="M25.5 33 v6 M28 30.5 v11 M30.5 33 v6" stroke="#4cd6a0" stroke-width="2" stroke-linecap="round"/></g>
+<text x="94" y="36" font-size="15" font-weight="600" fill="#111111">Accentum</text>
+<text x="94" y="54" font-size="12.5" fill="#8a8a8a">ANC toggle for Sennheiser</text><text x="94" y="69" font-size="12.5" fill="#8a8a8a">headphones</text>
+<rect x="94" y="78" width="62" height="24" rx="12" fill="#eef0f3"/><text x="125.0" y="94.5" font-size="12.5" font-weight="700" fill="#0a7cff" text-anchor="middle">GET</text>
+<line x1="94" y1="117.5" x2="272" y2="117.5" stroke="#e6e6e6"/>
+</svg>
